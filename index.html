@@ -10,52 +10,85 @@
 <meta property="og:image" content="https://zahrelia.com/light.jpg">
 <meta name="theme-color" content="#f8f6ef">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231c2b20'/%3E%3Ctext x='14' y='50' font-size='54' font-family='Georgia' fill='ivory'%3EZ%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="design.css">
+<link rel="stylesheet" href="design.css?v=2">
+<link rel="canonical" href="https://zahrelia.com/">
 </head>
 <body id="home">
 <header>
-<nav id="nav"><a href="#calme" data-ko="향수">Fragrance</a><a href="#studio" data-ko="브랜드 이야기">Our story</a></nav>
-<a class="brand" href="#home">ZAHRÉLIA</a>
-<div class="right"><a href="#contact" data-ko="문의">Contact</a><div class="languages"><button lang="en" aria-pressed="true" id="en">EN</button><span>/</span><button id="ko" aria-pressed="false" lang="ko">한국어</button></div></div>
-<button id="toggle" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+<button id="toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+<a href="#home" class="brand">ZAHRÉLIA</a>
+<nav id="nav">
+<a href="#calme" data-ko="향수">Fragrance</a>
+<a href="#studio" data-ko="브랜드 이야기">Our story</a>
+<a class="mobile" href="#contact" data-ko="구매 문의">Inquire</a>
+</nav>
+<div class="tools">
+<a class="inquire" href="#contact"><span data-ko="구매 문의">Inquire</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11"/></svg></a>
+<button id="lang" lang="ko" aria-label="한국어로 보기">KO</button>
+</div>
 </header>
 <main>
-<section class="hero">
-<img src="light.jpg" fetchpriority="high" width="1536" height="1024" alt="A linen curtain lifting in the light of a window facing the sea." data-ko="바다를 향한 창가에서 햇살을 머금고 나부끼는 커튼">
+<section class="hero" aria-label="Calme">
+<div class="scenes">
+<img src="light.jpg" width="1536" height="1024" fetchpriority="high" alt="A linen curtain lifting in a window over the sea." data-ko="바다를 향해 열린 창가에 나부끼는 커튼" class="active">
+<img src="magnolia.jpg" width="1536" height="1024" fetchpriority="low" alt="Late sunlight passing through a magnolia petal." data-ko="목련 꽃잎을 통과하는 오후의 빛" aria-hidden="true">
+<img src="wood.jpg" width="1536" height="1024" fetchpriority="low" alt="The last light of day on the rim of a wooden bowl." data-ko="나무 그릇의 가장자리에 닿는 저녁 햇살" aria-hidden="true">
+</div>
 <div class="intro">
-<div class="small">EAU DE PARFUM</div>
+<div class="label">Eau de Parfum</div>
 <h1>Calme</h1>
+<div class="verses" aria-live="polite">
 <p data-ko="바다를 향해 창을 여는 아침.">A window open to the sea.</p>
-<a href="#calme" class="cta" data-ko="칼므 만나보기">Discover Calme</a>
+<p hidden data-ko="목련과 백합 사이로 스며드는 빛.">Light falls on magnolia and lily.</p>
+<p hidden data-ko="해가 진 뒤에도 남아 있는 나무의 온기.">Wood holds the warmth of the day.</p>
+</div>
+<a class="discover" href="#calme"><span data-ko="칼므 만나보기">Discover Calme</span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M0 8h29m-7-7 7 7-7 7"/></svg></a>
+</div>
+<div class="controls">
+<div class="counter" aria-live="polite" aria-atomic="true">
+<span id="num">01</span><span class="track"></span><span>03</span>
+<span class="note" data-ko="바다 향">Sea Notes</span>
+<span hidden class="note" data-ko="목련, 백합">Magnolia, Lily</span>
+<span hidden class="note" data-ko="우디 노트">Woody Notes</span>
+</div>
+<button id="prev" aria-label="Previous note"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="M23 8H1m7 7L1 8l7-7"/></svg></button>
+<button id="next" aria-label="Next note"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="M1 8h22m-7-7 7 7-7 7"/></svg></button>
 </div>
 </section>
-<section class="product" id="calme">
-<img src="calme.jpg" width="1122" height="1402" alt="A study of light on a Zahrélia Calme fragrance card." data-ko="햇빛이 비치는 자흐렐리아 칼므 시향 카드의 이미지">
+<section id="calme" class="product">
+<img class="card" src="calme.jpg" alt="Reflected sunlight across the Zahrélia Calme fragrance card." data-ko="물빛이 반사된 자흐렐리아 칼므 시향 카드" width="1122" height="1402">
 <div class="copy">
-<div class="small" data-ko="첫 번째 향수">Our first fragrance</div>
 <h2>Calme</h2>
-<div class="meta" data-ko="오 드 퍼퓸 · 50 mL · 한국 제조">Eau de parfum &nbsp; · &nbsp; 50 mL &nbsp; · &nbsp; Made in Korea</div>
-<p data-ko="바다의 공기가 스쳐 지나고, 목련과 백합의 향이 고요히 퍼집니다. 숲속 깊은 곳에서 피어난 새벽의 숨결처럼 따뜻한 나무 향이 천천히 머뭅니다.">The curtain lifts. A breath of sea air drifts in, followed by magnolia and lily. A warm trace of wood lingers on the skin.</p>
+<div class="meta" data-ko="오 드 퍼퓸　·　50 mL　·　한국 제조">Eau de Parfum　·　50 mL　·　Made in Korea</div>
+<p data-ko="시원한 바다 향 사이로 목련과 백합이 피어납니다. 시간이 지나면 살결에 은은한 나무 향이 남습니다.">A breath of sea air gives way to magnolia and lily. As the flowers fade, warm woods linger on the skin.</p>
 <dl>
 <div><dt data-ko="탑 노트">Top</dt><dd data-ko="바다 향">Sea Notes</dd></div>
 <div><dt data-ko="미들 노트">Middle</dt><dd data-ko="목련, 백합">Magnolia, Lily</dd></div>
 <div><dt data-ko="베이스 노트">Base</dt><dd data-ko="우디 노트">Woody Notes</dd></div>
 </dl>
-<a class="cta dark" href="#contact" data-ko="미국 구매 문의">Ask about U.S. availability</a>
+<div id="contact">
+<p data-ko="미국 판매 가격 및 재고 문의">U.S. pricing &amp; availability</p>
+<div class="actions">
+<a class="email" href="mailto:zahrelia.official@gmail.com?subject=Calme%2050%20mL%20%E2%80%94%20U.S.%20inquiry&amp;body=Hello%20Zahr%C3%A9lia%2C%0D%0A%0D%0ACould%20you%20share%20the%20price%20and%20availability%20of%20Calme%2050%20mL%20in%20the%20U.S.%3F%0D%0A%0D%0AThank%20you%21" data-ko="이메일 문의">Email us</a>
+<a href="https://www.instagram.com/zahrelia.official/" target="_blank" rel="noopener noreferrer"><span data-ko="인스타그램">Instagram</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11"/></svg></a>
+</div>
+</div>
 </div>
 </section>
 <section id="studio">
-<div class="small" data-ko="자흐렐리아의 이야기">Our story</div>
+<div class="story">
+<div class="label" data-ko="브랜드 이야기">Our story</div>
 <h2 data-ko="모든 회복은 고요에서 시작됩니다.">All restoration begins in stillness.</h2>
-<p data-ko="자흐렐리아는 한국에서 시작해 지금은 남부 캘리포니아에서 향과 사진으로 일상의 장면을 기록합니다. 오후가 되어도 벽에 남아 있는 빛, 한참 뒤에도 소매 끝에서 문득 되살아나는 아침의 향처럼요.">Zahrélia began in Korea and is now based in Southern California. We work with fragrance and photography to hold on to small moments. A patch of sunlight on a wall. The scent of morning still caught in a sleeve at dusk.</p>
+<p data-ko="한국에서 시작한 자흐렐리아는 지금 남부 캘리포니아에서 향과 사진으로 일상의 순간을 기록합니다. 벽을 스치는 한낮의 빛, 저녁이 되어도 소매 끝에 남아 있는 아침의 향처럼요.">Zahrélia began in Korea. Today, in Southern California, we use fragrance and photography to hold on to small moments. A patch of sun on a wall. The scent of morning still caught in a sleeve at dusk.</p>
+</div>
+<div class="pair" aria-hidden="true"><img src="magnolia.jpg" alt="" loading="lazy"><img src="wood.jpg" alt="" loading="lazy"></div>
 </section>
 </main>
-<footer id="contact">
-<div><div class="small" data-ko="문의">Contact</div><h2 data-ko="칼므가 궁금하신가요?">Curious about Calme?</h2>
-<p data-ko="미국 판매 가격과 구매 가능 여부는 인스타그램 메시지나 이메일로 문의해 주세요.">For U.S. pricing and availability, send us a message on Instagram or by email.</p></div>
-<div class="actions"><a class="cta" href="https://www.instagram.com/zahrelia.official/" target="_blank" rel="noopener noreferrer">Instagram &nbsp; @zahrelia.official</a>
-<a class="line" href="mailto:zahrelia.official@gmail.com?subject=Calme%20%E2%80%94%20U.S.%20availability">zahrelia.official@gmail.com</a></div>
-<div class="end"><a class="brand" href="#home">ZAHRÉLIA</a><span>© Zahrélia</span><a href="#home" data-ko="처음으로">Back to top</a></div>
+<footer>
+<a class="brand" href="#home">ZAHRÉLIA</a>
+<a href="mailto:zahrelia.official@gmail.com">zahrelia.official@gmail.com</a>
+<a href="https://www.instagram.com/zahrelia.official/" target="_blank" rel="noopener noreferrer">@zahrelia.official</a>
+<a class="top" href="#home"><span data-ko="처음으로">Back to top</span> ↑</a>
 </footer>
-<script src="site.js"></script>
+<script src="site.js?v=2"></script>
 </body></html>
