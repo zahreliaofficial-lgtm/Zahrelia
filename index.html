@@ -7,11 +7,23 @@
 <meta name="description" content="Calme, the first eau de parfum from Zahrélia. Sea Notes, Magnolia, Lily and Woody Notes. Made in Korea. Based in Southern California.">
 <meta property="og:title" content="Calme by Zahrélia">
 <meta property="og:description" content="A window open to the sea. Discover our first eau de parfum, made in Korea.">
-<meta property="og:image" content="https://zahrelia.com/light.jpg">
+<meta property="og:image" content="https://zahrelia.com/calme-hero.jpg">
 <meta name="theme-color" content="#f8f6ef">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231c2b20'/%3E%3Ctext x='14' y='50' font-size='54' font-family='Georgia' fill='ivory'%3EZ%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="design.css?v=2">
 <link rel="canonical" href="https://zahrelia.com/">
+<style>
+.hero:has(.scenes img:first-child.active) {background:#252321}
+.scenes img:first-child {object-position:42% 51%}
+.hero:has(.scenes img:first-child.active) .scenes:after {background:linear-gradient(90deg,#161412b5,transparent 45%),linear-gradient(#16141288,transparent 23%,transparent 78%,#16141288)}
+@media(max-aspect-ratio: 6/5), (max-width:760px){
+.hero:has(.scenes img:first-child.active){align-items:end;padding-bottom:max(104px,13svh)}
+.hero .scenes img:first-child{height:64%;object-position:48% 52%}
+.hero:has(.scenes img:first-child.active) .scenes:after{background:linear-gradient(#151312b0,transparent 18%,transparent 47%,#252321 64%)}
+.hero:has(.scenes img:first-child.active) h1{font-size:clamp(46px,8svh,84px)}
+.hero:has(.scenes img:first-child.active) .discover{margin-top:16px}
+}
+</style>
 </head>
 <body id="home">
 <header>
@@ -30,7 +42,7 @@
 <main>
 <section class="hero" aria-label="Calme">
 <div class="scenes">
-<img src="light.jpg" width="1536" height="1024" fetchpriority="high" alt="A linen curtain lifting in a window over the sea." data-ko="바다를 향해 열린 창가에 나부끼는 커튼" class="active">
+<img src="calme-hero.jpg" width="2400" height="1600" fetchpriority="high" alt="Calme Eau de Parfum and its box in slanting sunlight." data-ko="사선으로 빛이 드는 곳에 놓인 칼므 향수와 상자" class="active">
 <img src="magnolia.jpg" width="1536" height="1024" fetchpriority="low" alt="Late sunlight passing through a magnolia petal." data-ko="목련 꽃잎을 통과하는 오후의 빛" aria-hidden="true">
 <img src="wood.jpg" width="1536" height="1024" fetchpriority="low" alt="The last light of day on the rim of a wooden bowl." data-ko="나무 그릇의 가장자리에 닿는 저녁 햇살" aria-hidden="true">
 </div>
